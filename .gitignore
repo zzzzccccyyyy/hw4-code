@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+venv/
+env/
+.venv/
+data/
+checkpoints/
+results/
+logs/
+
+part-1-code/out/
+part-1-code/out_augmented/
+*.bin
+
